@@ -1,0 +1,5 @@
+#+title: Cpp Project Structure
+#+author: Nicolò Plebani
+
+A simple c++ project structure with CMake, Conan, Doctest and Doxygen.
+This repository is used and discussed in my blog at this [[https://nicoloplebani.xyz//p/come-strutturare-un-progetto-in-cpp/][link]].
